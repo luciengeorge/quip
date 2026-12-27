@@ -17,17 +17,17 @@
   "dependencies": {
     "@vercel/connect": "0.4.3",
     "ai": "^7.0.58",
-    "convex": "^1.45.0",
+    "convex": "^1.48.0",
     "eve": "^0.44.3",
-    "zod": "4.4.3"
+    "zod": "4.6.7"
   },
   "devDependencies": {
     "@edge-runtime/vm": "5.0.0",
     "@types/node": "24.x",
     "convex-test": "0.0.56",
     "typescript": "7.0.2",
-    "vite": "8.2.2",
-    "vitest": "4.1.11"
+    "vite": "8.3.7",
+    "vitest": "4.1.12"
   },
   "engines": {
     "node": "24.x"
